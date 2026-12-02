@@ -71,7 +71,7 @@
   </htmlSetup>
 
   <CatalogServices>
-    <allowRemote>true</allowRemote>
+    <allowRemote>false</allowRemote>
   </CatalogServices>
 
   <NetcdfFileCache>
