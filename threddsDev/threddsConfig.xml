@@ -50,7 +50,7 @@
   </CORS>
 
   <CatalogServices>
-    <allowRemote>true</allowRemote>
+    <allowRemote>false</allowRemote>
   </CatalogServices>
 
   <HTTPFileCache>
