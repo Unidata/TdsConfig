@@ -1127,6 +1127,8 @@
       <authority>edu.ucar.unidata</authority>
       <documentation xlink:href="https://www.canada.ca/en/environment-climate-change/services/science-technology/centres/quebec.html#cmc" xlink:title="CMC Home page"/>
       <documentation type="rights">Freely available</documentation>
+      <documentation xlink:href="https://eccc-msc.github.io/open-data/licence/readme_en/"
+                     xlink:title="Environment and Climate Change Canada Data Services End-use Licence"/>
       <documentation type="processing_level">Transmitted through Unidata Internet Data Distribution.</documentation>
       <documentation type="processing_level">Read by CDM Grib Collection.</documentation>
 
@@ -1140,20 +1142,21 @@
       </publisher>
     </metadata>
     <dataset name="Regional Deterministic Prediction System (RDPS)">
+      <documentation xlink:href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdps/readme_rdps_en/"
+                     xlink:title="RDPS Documentation"/>
       <metadata inherited="true">
-        <documentation xlink:href="https://weather.gc.ca/model_forecast/index_e.html"
-                       xlink:title="RDPS home page"/>
+        <documentation xlink:href="https://eccc-msc.github.io/open-data/msc-data/nwp_rdps/readme_rdps-datamart_en/"
+                       xlink:title="RDPS Data Description"/>
       </metadata>
 
       <featureCollection name="RDPS North America 10km" featureType="GRIB2" harvest="true" path="grib/CMC/RDPS/NA_10km">
         <metadata inherited="true">
-          <documentation type="summary">Environment Canada (EC) / Canadian 
+          <documentation type="summary">Environment Canada (EC) / Canadian
             Meteorological Centre (CMC) Regional Deterministic Prediction System
             (RDPS) North America 10 km domain.
           </documentation>
         </metadata>
-
-        <collection spec="${DATA_DIR}/native/grid/CMC/RDPS/ps10km/CMC_RDPS_ps10km_#yyyyMMdd_HHmm#.grib2"
+        <collection spec="${DATA_DIR}/native/grid/CMC/RDPS/10km/CMC_RDPS_10km_#yyyyMMdd_HHmm#.grib2"
                     name="CMC_RDPS_NA_10km"
                     timePartition="file"
                     olderThan="5 min"/>

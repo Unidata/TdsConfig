@@ -8,5 +8,5 @@
 #
 # Regional Deterministic Prediction System (RDPS)
 #
-CMC	^CMC_reg_.*_(ps..km)_(........)(..)
-	FILE	${DATA_DIR}/native/grid/CMC/RDPS/\1/CMC_RDPS_\1_\2_\300.grib2
+CMC	(........)T([0-2][0-9])Z_MSC_RDPS_.*_RLatLon.*\.grib2$
+	FILE	${DATA_DIR}/native/grid/CMC/RDPS/10km/CMC_RDPS_10km_\1_\200.grib2
